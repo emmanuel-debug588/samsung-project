@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SAMSUNG</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+        }
+        body{
+            font-family: sans-serif;
+        }
+        a{
+            text-decoration: none;
+        }
+        .cta:hover{
+            color: black;
+            background-color: aliceblue;
+        }
+        .click:hover{
+            color: black;
+            background-color: white;
+        }
+        header{
+            display: flex;
+            justify-content: right;
+            align-items: center;
+            padding: 20px 20px;
+            gap: 30px;
+        }
+        .cta{
+            background-color: black;
+            border-style: solid;
+            border-radius: 20px;
+            color: white;
+            padding: 10px 20px;
+            border-width: 1px;
+            font-size: 13px;
+        }
+        .hero-section{
+            background: linear-gradient(rgba(0, 0, 0,0.3)) ,url("./Samsung.jpg");
+            height: 100vh;
+            width: 100%;
+        }
+        .hero-header{
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            position: sticky;
+            top: 0;
+        }
+        .icons{
+            display: flex;
+            gap: 20px;
+            font-size: 20px;
+            color: white;
+            padding-right: 20px;
+        }
+        .about-section{
+            background: url("img1.jpg");
+            height: 100vh;
+            width: 100%;
+            margin-top: 70px;
+        }
+        .hero-section h3{
+            color: white;
+            padding: 20px 20px;
+        }
+        .hero-section h2{
+            font-size: 60px;
+            color: white;
+            padding-top: 100px;
+            padding-left: 50px;
+        }
+        .about-section h2{
+            font-size: 50px;
+            color: white;
+            padding-top: 150px;
+            padding-left: 50px;
+        }
+        .hero-section p{
+            padding-left: 50px;
+            font-size: 30px;
+            padding-top: 20px;
+            padding-bottom: 20px;
+        }
+        .about-section p{
+            padding-left: 50px;
+            font-size: 35px;
+            padding-top: 20px;
+            padding-bottom: 20px;
+            color: white;
+        }
+        .hero-section a{
+            border-radius: 25px;
+            border-style: solid;
+            border-width: 1px;
+            padding: 10px 20px;
+            margin: 20px 10px 10px 50px;
+            color: white;
+            font-size: 13px;
+        }
+        .wrd{
+            font-size: 22px;
+            color: black;
+            padding-bottom: 30px;
+            padding-top: 35px;
+            text-align: center;
+        }
+        .text{
+            font-size: 22px;
+            color: black;
+            padding-top: 35px;
+            text-align: center;
+            padding-bottom: 60px;
+        }
+        .pic{
+            height: 150px;
+        }
+        .gadget-content{
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding-left: 50px;
+            padding-right: 50px;
+        }
+        .btn{
+            border-radius: 20px;
+            border-style: solid;
+            border-width: 1px; 
+            padding: 10px 20px;
+            font-size: 13px;
+            color: white;
+        }
+        .btn:hover{
+            color: black;
+            background-color: white;
+        }
+        .btn-one{
+            text-decoration: underline;
+            padding-left: 50px;
+            color: white;
+            font-size: 13px;
+        }
+        .tv-content{
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding-left: 50px;
+            padding-right: 50px;
+        }
+        @media (max-width: 480px){
+            header{
+                display: flex;
+                justify-content: right;
+                align-items: center;
+                padding: 20px 20px;
+                gap: 20px;
+                width: 548px;
+            }
+            .hero-section{
+                height: 50vh;
+                width: 590px;
+            }
+            .hero-header{
+                width: 100%;
+                display: flex;
+                justify-content: space-between;
+            }
+            .about-section{
+                height: 50vh;
+                width: 590px;
+            }
+            .wrd{
+                font-size: 16px;
+            }
+            .pic{
+                height: 100px;
+                padding-bottom: 20px;
+            }
+            .gadget-content{
+                gap: 50px;
+                padding-left: 30px;
+                padding-right: 20px;
+            }
+            .text{
+                font-size: 16px;
+                padding-top: 70px;
+                padding-bottom: 30px;
+            }
+            .tv-content{
+                padding-left: 30px;
+                display: grid;
+                grid-template-columns: repeat(2, 1fr);
+                column-gap: 150px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <p>choose your location and language.</p>
+        <p class="cta">Continue</p>
+    </header>
+    <section class="hero-section">
+        <div class="hero-container">
+            <!-- //hero-header -->
+            <div class="hero-header">
+                <h3>SAMSUNG</h3>
+                <div class="icons">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                    <i class="fa-solid fa-user"></i>
+                    <i class="fa-solid fa-bars"></i>
+                </div>
+            </div>
+            <!-- -----hero------content -->
+            <div class="hero-content">
+                <h2>Black Friday</h2>
+                <p>Get the latest AI tech.</p>
+                <a class="click" href="">Learn more</a>
+            </div>  
+        </div>
+    </section>
+    <section class="gadget-section">
+        <div class="gadget-content">
+            <!---first---gadget-->
+            <div class="first-gadget" style="background-color: ghostwhite;">
+                <p class="wrd">Galaxy Z Flip7</p>
+                <img class="pic" src="./galaxy z.jpg" alt="">
+            </div>
+            <!---second---gadget-->
+            <div class="second-gadget" style="background-color: ghostwhite;">
+                <p class="wrd">Galaxy S25 FE</p>
+                <img class="pic" src="./galaxy fe.jpg" alt="">
+            </div>
+            <!---third---gadget-->
+            <diV class="third-gadget" style="background-color: ghostwhite;">
+                <p class="wrd">Galaxy Watch8 Classic</p>
+                <img class="pic" src="./galaxy watch.jpg" alt="">
+            </diV>
+            <!----fourth--gadget-->
+            <div class="fourth-gadget" style="background-color: ghostwhite;">
+                <p class="wrd">Galaxy Tab S11 Ultra</p>
+                <img class="pic" src="./galaxy-tab.jpg" alt="">
+            </div>
+        </div>
+    </section>
+    <section class="about-section">
+        <div class="about-content">
+            <h2>Be together, watch <br>together</h2>
+            <p>Samsung Vision AI</p>
+            <div style="display: flex; gap: 25px; align-items: center;">
+                <a class="btn-one" href="">Learn more</a>
+                <a class="btn" href="">View all</a>
+            </div>
+        </div>
+    </section>
+    <section class="tv-section">
+        <div class="tv-content">
+            <!----first--tv-->
+            <div class="first-tv" style="background-color: ghostwhite;">
+                <p class="text">NEO QLED 8K</p>
+                <img class="pic" src="./Neo.jpg" alt="">
+            </div>
+            <!----second--tv-->
+            <div class="second-tv" style="background-color: ghostwhite;">
+                <p class="text">OLED</p>
+                <img class="pic" src="./oled.jpg" alt="">
+            </div>
+            <!----third--tv-->
+            <div class="third-tv" style="background-color: ghostwhite;">
+                <p class="text">Q-Series Soundbar</p>
+                <img class="pic" src="./Soundbar.jpg" alt="">
+            </div>
+            <!----fourth--tv-->
+            <div class="fourth-tv" style="background-color: ghostwhite;">
+                <p class="text">Odyssey OLED G8</p>
+                <img class="pic" src="./odyssey.jpg" alt="">
+            </div>
+        </div>
+    </section>
+</body>
+</html>
